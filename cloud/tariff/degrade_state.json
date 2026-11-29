@@ -1,23 +1,23 @@
 {
  "move": {
   "rounds": 0,
-  "cleared": "2026-11-28 11:15:25"
+  "cleared": "2026-11-29 09:59:34"
  },
  "unicom": {
   "rounds": 0,
-  "last_ok": "2026-11-28 11:16:57",
+  "last_ok": "2026-11-29 10:02:50",
   "last_n": 8126,
   "baseline_n": 8126
  },
  "cbn": {
   "rounds": 0,
-  "last_ok": "2026-11-28 11:17:54",
+  "last_ok": "2026-11-29 10:05:52",
   "last_n": 345,
   "baseline_n": 345
  },
  "telecom": {
   "rounds": 0,
-  "last_ok": "2026-11-28 11:17:54",
+  "last_ok": "2026-11-29 10:05:52",
   "last_n": 1143,
   "baseline_n": 1143
  }

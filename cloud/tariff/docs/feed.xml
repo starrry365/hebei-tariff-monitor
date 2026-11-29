@@ -5,6 +5,16 @@
 <description>河北移动/联通/电信/广电资费目录每日巡检捕获的业务变更（新增 / 下线 / 字段变更）</description>
 <language>zh-CN</language>
 <item>
+<title>2026-11-29 河北电信：变更 2</title>
+<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/ct-2026-11-29.md</link>
+<category>变更</category>
+<guid isPermaLink="false">2026-11-29-telecom</guid>
+<pubDate>Sun, 29 Nov 2026 09:59:09 +0800</pubDate>
+<description>2026-11-29 河北电信：变更 2
+± 视频汇聚（月包）
+± 视频汇聚（月包）</description>
+</item>
+<item>
 <title>2026-11-28 河北电信：变更 2</title>
 <link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/ct-2026-11-28.md</link>
 <category>变更</category>
@@ -709,15 +719,5 @@
 ＋ 爱家生活-智能厨电30元包存量版 -冀享专属
 ＋ IPTV奇好看VIP（亲情付）
 ＋ 宽带提速千兆-家庭安防专属</description>
-</item>
-<item>
-<title>2026-11-04 河北电信：变更 2</title>
-<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/ct-2026-11-04.md</link>
-<category>变更</category>
-<guid isPermaLink="false">2026-11-04-telecom</guid>
-<pubDate>Wed, 04 Nov 2026 09:15:39 +0800</pubDate>
-<description>2026-11-04 河北电信：变更 2
-± 视频汇聚（月包）
-± 视频汇聚（月包）</description>
 </item>
 </channel></rss>
