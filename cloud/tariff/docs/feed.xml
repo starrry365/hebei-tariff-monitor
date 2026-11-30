@@ -5,6 +5,50 @@
 <description>河北移动/联通/电信/广电资费目录每日巡检捕获的业务变更（新增 / 下线 / 字段变更）</description>
 <language>zh-CN</language>
 <item>
+<title>2026-11-30 河北电信：变更 2</title>
+<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/ct-2026-11-30.md</link>
+<category>变更</category>
+<guid isPermaLink="false">2026-11-30-telecom</guid>
+<pubDate>Mon, 30 Nov 2026 10:39:56 +0800</pubDate>
+<description>2026-11-30 河北电信：变更 2
+± 视频汇聚（月包）
+± 视频汇聚（月包）</description>
+</item>
+<item>
+<title>2026-11-30 中国广电：变更 5</title>
+<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/cbn-2026-11-30.md</link>
+<category>变更</category>
+<guid isPermaLink="false">2026-11-30-cbn</guid>
+<pubDate>Mon, 30 Nov 2026 10:39:53 +0800</pubDate>
+<description>2026-11-30 中国广电：变更 5
+± 25版高校专属通用流量200G
+± 高校专属通用流量200G
+± 惠民年卡2.0
+± 惠民年卡2.0MAX
+± 惠民月卡2.0</description>
+</item>
+<item>
+<title>2026-11-30 河北联通：下线 2</title>
+<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/unicom-2026-11-30.md</link>
+<category>下线</category>
+<guid isPermaLink="false">2026-11-30-unicom</guid>
+<pubDate>Mon, 30 Nov 2026 10:41:46 +0800</pubDate>
+<description>2026-11-30 河北联通：下线 2
+－ 积分狂欢好运开转
+－ 积分狂欢爆款秒杀</description>
+</item>
+<item>
+<title>2026-11-30 河北移动：变更 3</title>
+<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/2026-11-30.md</link>
+<category>变更</category>
+<guid isPermaLink="false">2026-11-30-move</guid>
+<pubDate>Mon, 30 Nov 2026 10:41:18 +0800</pubDate>
+<description>2026-11-30 河北移动：变更 3
+± 流量日包1GB
+± 流量日包2GB
+± 流量日包5GB</description>
+</item>
+<item>
 <title>2026-11-29 河北电信：变更 2</title>
 <link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/ct-2026-11-29.md</link>
 <category>变更</category>
@@ -673,51 +717,5 @@
 ＋ 唐山移动存费享好礼活动
 ＋ 移动爱家光网感恩回馈活动
 ＋ 移动爱家尊享回馈活动</description>
-</item>
-<item>
-<title>2026-11-05 河北电信：下线 4</title>
-<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/ct-2026-11-05.md</link>
-<category>下线</category>
-<guid isPermaLink="false">2026-11-05-telecom</guid>
-<pubDate>Thu, 05 Nov 2026 09:26:40 +0800</pubDate>
-<description>2026-11-05 河北电信：下线 4
-－ 电子渠道-享20元话费（12个月）
-－ 电子渠道-享5GB国内通用流量（12个月）
-－ 电子渠道-存100元另享120元（月享10元）
-－ 电子渠道-存50元另享50元（月享10元）</description>
-</item>
-<item>
-<title>2026-11-05 中国广电：新增 1</title>
-<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/cbn-2026-11-05.md</link>
-<category>新增</category>
-<guid isPermaLink="false">2026-11-05-cbn</guid>
-<pubDate>Thu, 05 Nov 2026 09:26:40 +0800</pubDate>
-<description>2026-11-05 中国广电：新增 1
-＋ 满意度调查回馈20G通用流量月包</description>
-</item>
-<item>
-<title>2026-11-05 河北联通：新增 4</title>
-<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/unicom-2026-11-05.md</link>
-<category>新增</category>
-<guid isPermaLink="false">2026-11-05-unicom</guid>
-<pubDate>Thu, 05 Nov 2026 09:31:43 +0800</pubDate>
-<description>2026-11-05 河北联通：新增 4
-＋ 畅越冰激凌升级版套餐存1062元送1062元终端券合约36个月（河北）-次月生效
-＋ 畅越冰激凌升级版套餐存240元送240元终端券合约24个月（河北）-次月生效
-＋ 畅越冰激凌升级版套餐存360元送360元终端券合约36个月（河北）-次月生效
-＋ 畅越冰激凌升级版套餐存720元送720元终端券合约36个月（河北）-次月生效</description>
-</item>
-<item>
-<title>2026-11-05 河北移动：新增 5 · 变更 26</title>
-<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/2026-11-05.md</link>
-<category>新增</category><category>变更</category>
-<guid isPermaLink="false">2026-11-05-move</guid>
-<pubDate>Thu, 05 Nov 2026 09:27:03 +0800</pubDate>
-<description>2026-11-05 河北移动：新增 5 · 变更 26
-＋ 2026移动看家服务双摄（室内）存量版-冀享专属
-＋ 2026移动看家服务双摄（室外）存量版-冀享专属
-＋ 爱家生活-智能厨电30元包存量版 -冀享专属
-＋ IPTV奇好看VIP（亲情付）
-＋ 宽带提速千兆-家庭安防专属</description>
 </item>
 </channel></rss>
