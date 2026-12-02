@@ -5,6 +5,43 @@
 <description>河北移动/联通/电信/广电资费目录每日巡检捕获的业务变更（新增 / 下线 / 字段变更）</description>
 <language>zh-CN</language>
 <item>
+<title>2026-12-03 中国广电：变更 3</title>
+<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/cbn-2026-12-03.md</link>
+<category>变更</category>
+<guid isPermaLink="false">2026-12-03-cbn</guid>
+<pubDate>Thu, 03 Dec 2026 00:48:56 +0800</pubDate>
+<description>2026-12-03 中国广电：变更 3
+± 外籍15天卡
+± 外籍30天卡
+± 外籍7天卡</description>
+</item>
+<item>
+<title>2026-12-03 河北联通：新增 1 · 下线 289 · 变更 29</title>
+<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/unicom-2026-12-03.md</link>
+<category>新增</category><category>下线</category><category>变更</category>
+<guid isPermaLink="false">2026-12-03-unicom</guid>
+<pubDate>Thu, 03 Dec 2026 00:48:06 +0800</pubDate>
+<description>2026-12-03 河北联通：新增 1 · 下线 289 · 变更 29
+＋ eSIM尝鲜季Mate X8eSIM手机权益
+－ 联通云游卡（2025畅享版）套餐29元/月
+－ 20元500分钟语音包
+－ 6元100分钟语音包
+－ 今日头条定向流量月包15元6GB-立即生效</description>
+</item>
+<item>
+<title>2026-12-03 河北移动：新增 9 · 下线 38 · 变更 84</title>
+<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/2026-12-03.md</link>
+<category>新增</category><category>下线</category><category>变更</category>
+<guid isPermaLink="false">2026-12-03-move</guid>
+<pubDate>Thu, 03 Dec 2026 00:46:27 +0800</pubDate>
+<description>2026-12-03 河北移动：新增 9 · 下线 38 · 变更 84
+＋ AI手机优选权益包（50元）-0预存
+＋ AI手机优选权益包（50元）-0预存-冀享专属
+＋ AI手机优选权益包（50元）-全额预存
+＋ AI手机优选权益包（50元）-全额预存-冀享专属
+＋ AI手机优选权益包（50元）-半预存</description>
+</item>
+<item>
 <title>2026-11-30 河北电信：变更 2</title>
 <link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/ct-2026-11-30.md</link>
 <category>变更</category>
@@ -683,39 +720,5 @@
 ± 5G宽视界钻石会员
 ± 5G宽视界频道会员（放映厅）
 ± 5G宽视界频道会员（短剧）</description>
-</item>
-<item>
-<title>2026-11-07 河北移动：新增 2 · 变更 8</title>
-<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/2026-11-07.md</link>
-<category>新增</category><category>变更</category>
-<guid isPermaLink="false">2026-11-07-move</guid>
-<pubDate>Sat, 07 Nov 2026 08:52:56 +0800</pubDate>
-<description>2026-11-07 河北移动：新增 2 · 变更 8
-＋ 保定医保流量融合产品（普通版）-3个月
-＋ 保定家财流量融合产品-3个月
-± 神州行欢孝包2024版-10元
-± 神州行欢孝包2024版-20元
-± 神州行欢孝包2024版-35元</description>
-</item>
-<item>
-<title>2026-11-06 河北联通：变更 2</title>
-<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/unicom-2026-11-06.md</link>
-<category>变更</category>
-<guid isPermaLink="false">2026-11-06-unicom</guid>
-<pubDate>Fri, 06 Nov 2026 09:33:13 +0800</pubDate>
-<description>2026-11-06 河北联通：变更 2
-± 20元500分钟语音包
-± 6元100分钟语音包</description>
-</item>
-<item>
-<title>2026-11-06 河北移动：新增 3</title>
-<link>https://github.com/starrry365/hebei-tariff-monitor/blob/main/cloud/tariff/changes/2026-11-06.md</link>
-<category>新增</category>
-<guid isPermaLink="false">2026-11-06-move</guid>
-<pubDate>Fri, 06 Nov 2026 09:30:47 +0800</pubDate>
-<description>2026-11-06 河北移动：新增 3
-＋ 唐山移动存费享好礼活动
-＋ 移动爱家光网感恩回馈活动
-＋ 移动爱家尊享回馈活动</description>
 </item>
 </channel></rss>
